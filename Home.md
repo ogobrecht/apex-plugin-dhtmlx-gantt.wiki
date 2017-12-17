@@ -5,3 +5,4 @@ You can share your tips and tricks with the community here. Please use this glob
 Internal links can be set in this style: `[[Home]]` - you simply put your new page name into double square brackets.
 
 * [[Different cursors for each task edition operations and the link control points]] by [S-Marek](/S-Marek)
+* [[Task text templates and custom markers]] by [ogobrecht](/ogobrecht)
