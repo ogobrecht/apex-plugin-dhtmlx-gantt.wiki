@@ -1,9 +1,26 @@
 The dhtmlxGantt API is extensive. If you want to customize the content of the tasks you should look first for the different [templates](https://docs.dhtmlx.com/gantt/desktop__timeline_templates.html).
 
-Notes:
+## Target
 
-- We deliver in the region query the additional attributes `duration_old` (the original estimation in days) and `priority` (integer: 1=high, 2=medium, 3=low)
-- How you calculate the priority in the query is up to you - we want here simply mark the low prio tasks in green and the high prio tasks in red
+- Show possible text templates
+- Mark the tasks where the progress is slower(high prio) or faster(low prio) then estimated
+- Mark the low prio tasks in green and the high prio tasks in red
+- Add two additional markers per task without disturbing the other text informations
+  - The top marker shows original estimated end date
+  - The bottom marker shows again the progress
+  - Both markers are only examples to show how you can add additional information
+  - Consider also to use the tooltip functionality for more infos
+
+## Notes
+
+- Requirement example by Gabriel Dragoi
+- We deliver in the region query the following additional attributes
+  - `duration_old` - the original estimation in days
+  - `priority` - integer: 1=high, 2=medium, 3=low
+- The current `duration` is calculated by the backend with the help of the current `progress` and `start_date`
+- How you calculate/define the priority in the query is up to you
+
+## JavaScript
 
 Region attributes "Before Init JS Code":
 
@@ -67,7 +84,9 @@ gantt.attachEvent("onDataRender", function(){
 });
 ```
 
-The needed styles - placed in the page as inline CSS:
+## Styles
+
+Placed in the page as inline CSS:
 
 ```css
 .high{
@@ -122,4 +141,8 @@ The needed styles - placed in the page as inline CSS:
     line-height: 9px;
 }
 ```
+
+## Result
+
+![task template and custom markers](https://github.com/ogobrecht/wiki-images/blob/master/apex-plugin-dhtmlx-gantt/task-templates-and-custom-markers.png)
 
