@@ -5,6 +5,8 @@ Notes:
 - We deliver in the region query the additional attributes `duration_old` (the original estimation in days) and `priority` (integer: 1=high, 2=medium, 3=low)
 - How you calculate the priority in the query is up to you - we want here simply mark the low prio tasks in green and the high prio tasks in red
 
+Region attributes "Before Init JS Code":
+
 ```js
 // https://docs.dhtmlx.com/gantt/desktop__timeline_templates.html
 
