@@ -1,7 +1,8 @@
 During daily usage of the plugin I often had made incorrectly edits of task with mouse, especially when task progress is 0% or 100%. In close distance at task ends, the mouse allows modify different parameters: start/end date, progress and linking tasks. By default the mouse cursor is displayed in the same way.
 
 As a workaround I have added the below CSS code to the inline CSS box for page properties in APEX.
-```
+
+```css
 /* Classes used to increase the distance between the link control point and the task bar */
 .gantt_link_control.task_left {
   left:  -20px !important;
